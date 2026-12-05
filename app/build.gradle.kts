@@ -133,8 +133,8 @@ dependencies {
     implementation("com.google.android.exoplayer:exoplayer-core:2.19.1")
     implementation("com.google.android.exoplayer:exoplayer-ui:2.19.1")
 
-    // Vico (Charts)
-    implementation("com.patrykvegy:vico-compose:2.0.0")
+    // Vico (Charts) - correct coordinate
+    implementation("com.patrykandpatrick.vico:compose:2.0.0")
 
     // WorkManager
     implementation("androidx.work:work-runtime-ktx:2.9.0")
