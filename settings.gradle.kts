@@ -9,18 +9,6 @@ pluginManagement {
             if (requested.id.id == "com.android.application") {
                 useModule("com.android.tools.build:gradle:8.5.0")
             }
-            if (requested.id.id == "org.jetbrains.kotlin.android") {
-                useModule("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24")
-            }
-            if (requested.id.id == "org.jetbrains.kotlin.jvm") {
-                useModule("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24")
-            }
-            if (requested.id.id == "org.jetbrains.kotlin.plugin.serialization") {
-                useModule("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24")
-            }
-            if (requested.id.id == "org.jetbrains.kotlin.plugin.compose") {
-                useModule("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24")
-            }
             if (requested.id.id == "com.google.dagger.hilt.android") {
                 useModule("com.google.dagger:hilt-android-gradle-plugin:2.51")
             }
