@@ -1,0 +1,51 @@
+# Gradle
+.gradle/
+build/
+*/build/
+*/build.gradle
+*/build.gradle.kts
+
+# Local configuration
+local.properties
+gradle.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+*.idea/
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.oat
+*.odex
+
+# Generated files
+*/generated/
+*/captures/
+*.hprof
+
+# Keystore
+keystore/
+*.keystore
+*.jks
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cache
+.cache/
+*/cache/
+
+# Temporary files
+*.tmp
+*.temp

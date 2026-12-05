@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="arise_free_db" />
+        <include domain="sharedpref" path="." />
+        <exclude domain="database" path="arise_free_db" tables="room_master_table" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="arise_free_db" />
+        <include domain="sharedpref" path="." />
+        <exclude domain="database" path="arise_free_db" tables="room_master_table" />
+    </device-transfer>
+</data-extraction-rules>

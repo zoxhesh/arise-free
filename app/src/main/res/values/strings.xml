@@ -1,0 +1,148 @@
+<resources>
+    <string name="app_name">Arise Free</string>
+    <string name="app_name_short">Arise</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome">Welcome to Arise Free</string>
+    <string name="onboarding_subtitle">Your completely free fitness companion</string>
+    <string name="onboarding_name_hint">Enter your name</string>
+    <string name="onboarding_gender">Gender</string>
+    <string name="onboarding_dob">Date of Birth</string>
+    <string name="onboarding_height">Height</string>
+    <string name="onboarding_weight">Weight</string>
+    <string name="onboarding_fitness_level">Fitness Level</string>
+    <string name="onboarding_primary_goal">Primary Goal</string>
+    <string name="onboarding_secondary_goals">Secondary Goals</string>
+    <string name="onboarding_activity_level">Activity Level</string>
+    <string name="onboarding_equipment">Available Equipment</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_get_started">Get Started</string>
+
+    <!-- Home -->
+    <string name="home_continue_workout">Continue Workout</string>
+    <string name="home_todays_workout">Today\'s Workout</string>
+    <string name="home_this_week">This Week</string>
+    <string name="home_recommended_programs">Recommended Programs</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="home_see_all">See all</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_programs">Programs</string>
+    <string name="nav_exercises">Exercises</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Programs -->
+    <string name="programs_title">Workout Programs</string>
+    <string name="programs_filter">Filter</string>
+    <string name="programs_sort">Sort</string>
+    <string name="program_detail_start">Start Program</string>
+    <string name="program_detail_weeks">Weeks</string>
+    <string name="program_detail_days_per_week">Days/Week</string>
+    <string name="program_detail_difficulty">Difficulty</string>
+    <string name="program_detail_equipment">Equipment Needed</string>
+
+    <!-- Workouts -->
+    <string name="workout_start">Start Workout</string>
+    <string name="workout_exercises">Exercises</string>
+    <string name="workout_sets">Sets</string>
+    <string name="workout_reps">Reps</string>
+    <string name="workout_weight">Weight</string>
+    <string name="workout_rest">Rest</string>
+    <string name="workout_duration">Duration</string>
+    <string name="workout_difficulty">Difficulty</string>
+
+    <!-- Workout Player -->
+    <string name="player_rest_timer">Rest Timer</string>
+    <string name="player_next_exercise">Next Exercise</string>
+    <string name="player_complete_set">Complete Set</string>
+    <string name="player_skip_exercise">Skip</string>
+    <string name="player_finish_workout">Finish Workout</string>
+    <string name="player_set_completed">Set Completed</string>
+    <string name="player_enter_weight">Enter Weight</string>
+    <string name="player_enter_reps">Enter Reps</string>
+    <string name="player_enter_rpe">RPE (1-10)</string>
+
+    <!-- Exercise Library -->
+    <string name="exercise_library_title">Exercise Library</string>
+    <string name="exercise_search">Search exercises</string>
+    <string name="exercise_filter_muscle">Muscle Group</string>
+    <string name="exercise_filter_equipment">Equipment</string>
+    <string name="exercise_filter_difficulty">Difficulty</string>
+    <string name="exercise_filter_type">Type</string>
+    <string name="exercise_detail_instructions">Instructions</string>
+    <string name="exercise_detail_muscles">Muscles Worked</string>
+    <string name="exercise_detail_equipment">Equipment</string>
+    <string name="exercise_detail_difficulty">Difficulty</string>
+    <string name="exercise_detail_tips">Tips</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progress</string>
+    <string name="progress_body_measurements">Body Measurements</string>
+    <string name="progress_progress_photos">Progress Photos</string>
+    <string name="progress_strength_charts">Strength Charts</string>
+    <string name="progress_volume_chart">Volume Over Time</string>
+    <string name="progress_pr_chart">Personal Records</string>
+    <string name="progress_add_measurement">Add Measurement</string>
+    <string name="progress_add_photo">Add Photo</string>
+    <string name="progress_export_data">Export Data</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_achievements">Achievements</string>
+    <string name="profile_stats">Statistics</string>
+    <string name="profile_export">Export Data</string>
+    <string name="profile_backup">Backup & Restore</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_units">Units</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_workout_reminders">Workout Reminders</string>
+    <string name="settings_reminder_time">Reminder Time</string>
+    <string name="settings_health_connect">Health Connect</string>
+    <string name="settings_data_privacy">Data Privacy</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+
+    <!-- Units -->
+    <string name="unit_kg">kg</string>
+    <string name="unit_lb">lb</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_ft">ft</string>
+    <string name="unit_in">in</string>
+
+    <!-- Common -->
+    <string name="common_save">Save</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_done">Done</string>
+    <string name="common_next">Next</string>
+    <string name="common_back">Back</string>
+    <string name="common_skip">Skip</string>
+    <string name="common_loading">Loading…</string>
+    <string name="common_error">Something went wrong</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_no_data">No data available</string>
+
+    <!-- Achievements -->
+    <string name="achievement_unlocked">Achievement Unlocked!</string>
+    <string name="achievement_first_workout">First Workout</string>
+    <string name="achievement_streak_7">7 Day Streak</string>
+    <string name="achievement_streak_30">30 Day Streak</string>
+    <string name="achievement_10_workouts">10 Workouts</string>
+    <string name="achievement_50_workouts">50 Workouts</string>
+    <string name="achievement_100_workouts">100 Workouts</string>
+
+    <!-- Permissions -->
+    <string name="permission_notifications_title">Enable Notifications</string>
+    <string name="permission_notifications_message">We need permission to send workout reminders</string>
+    <string name="permission_health_connect_title">Connect Health Data</string>
+    <string name="permission_health_connect_message">Sync workouts with Health Connect</string>
+</resources>
