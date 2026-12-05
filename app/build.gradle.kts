@@ -1,9 +1,8 @@
 plugins {
     id("com.android.application") version "8.5.0"
     id("org.jetbrains.kotlin.android") version "1.9.24"
-    id("org.jetbrains.kotlin.plugin.compose") version "1.9.24"
     id("org.jetbrains.kotlin.plugin.serialization") version "1.9.24"
-    id("com.google.devtools.ksp") version "1.9.24-1.0.14"
+    id("com.google.devtools.ksp") version "1.9.24-1.0.20"
     id("com.google.dagger.hilt.android") version "2.51"
 }
 
@@ -38,6 +37,19 @@ android {
             isShrinkResources = false
             applicationIdSuffix = ".debug"
             versionNameSuffix = "-debug"
+        }
+    }
+
+    // Only configure release signing if all secrets are provided
+    tasks.withType<com.android.build.gradle.tasks.AssembleRelease>().configureEach {
+        val storeFile = System.getenv("KEYSTORE_PATH") ?: "keystore/release.keystore"
+        val storePassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
+        val keyAlias = System.getenv("KEY_ALIAS") ?: ""
+        val keyPassword = System.getenv("KEY_PASSWORD") ?: ""
+
+        if (storePassword.isBlank() || keyAlias.isBlank() || keyPassword.isBlank()) {
+            // Skip signing - will produce unsigned APK
+            println("Warning: Release signing secrets not provided, building unsigned APK")
         }
     }
 
