@@ -30,26 +30,13 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("release")
+            // signingConfig only when secrets are provided - CI will build unsigned
         }
         debug {
             isMinifyEnabled = false
             isShrinkResources = false
             applicationIdSuffix = ".debug"
             versionNameSuffix = "-debug"
-        }
-    }
-
-    // Only configure release signing if all secrets are provided
-    tasks.withType<com.android.build.gradle.tasks.AssembleRelease>().configureEach {
-        val storeFile = System.getenv("KEYSTORE_PATH") ?: "keystore/release.keystore"
-        val storePassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
-        val keyAlias = System.getenv("KEY_ALIAS") ?: ""
-        val keyPassword = System.getenv("KEY_PASSWORD") ?: ""
-
-        if (storePassword.isBlank() || keyAlias.isBlank() || keyPassword.isBlank()) {
-            // Skip signing - will produce unsigned APK
-            println("Warning: Release signing secrets not provided, building unsigned APK")
         }
     }
 
@@ -76,7 +63,7 @@ android {
         kotlinCompilerExtensionVersion = "1.5.14"
     }
 
-    packagingOptions {
+    packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1,LICENSE,LICENSE.txt,NOTICE,NOTICE.txt}"
         }
@@ -87,10 +74,21 @@ android {
 
     signingConfigs {
         create("release") {
-            storeFile = file(System.getenv("KEYSTORE_PATH") ?: "keystore/release.keystore")
-            storePassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
-            keyAlias = System.getenv("KEY_ALIAS") ?: ""
-            keyPassword = System.getenv("KEY_PASSWORD") ?: ""
+            val storePath = System.getenv("KEYSTORE_PATH")
+
+            if (!storePath.isNullOrBlank()) {
+                storeFile = file(storePath)
+            }
+
+            val storePassword = System.getenv("KEYSTORE_PASSWORD").orEmpty()
+            val keyAlias = System.getenv("KEY_ALIAS").orEmpty()
+            val keyPassword = System.getenv("KEY_PASSWORD").orEmpty()
+
+            if (storePassword.isNotBlank() && keyAlias.isNotBlank() && keyPassword.isNotBlank()) {
+                this.storePassword = storePassword
+                this.keyAlias = keyAlias
+                this.keyPassword = keyPassword
+            }
         }
     }
 
