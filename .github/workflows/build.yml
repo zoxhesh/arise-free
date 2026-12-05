@@ -28,7 +28,7 @@ jobs:
           cache: 'gradle'
 
       - name: Run Lint
-        run: ./gradlew :app:lintDebug --no-daemon
+        run: ./gradlew :app:lintDebug --no-daemon --stacktrace --info
 
       - name: Upload Lint Report
         if: always()
@@ -52,7 +52,7 @@ jobs:
           cache: 'gradle'
 
       - name: Run Unit Tests
-        run: ./gradlew :app:testDebugUnitTest --no-daemon
+        run: ./gradlew :app:testDebugUnitTest --no-daemon --stacktrace
 
       - name: Upload Test Reports
         if: always()
@@ -76,7 +76,7 @@ jobs:
           cache: 'gradle'
 
       - name: Build Debug APK
-        run: ./gradlew :app:assembleDebug --no-daemon
+        run: ./gradlew :app:assembleDebug --no-daemon --stacktrace
 
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
@@ -100,7 +100,7 @@ jobs:
           cache: 'gradle'
 
       - name: Build Release APK
-        run: ./gradlew :app:assembleRelease --no-daemon
+        run: ./gradlew :app:assembleRelease --no-daemon --stacktrace
 
       - name: Upload Unsigned Release APK
         uses: actions/upload-artifact@v4
@@ -110,7 +110,7 @@ jobs:
           retention-days: 30
 
       - name: Build Release AAB
-        run: ./gradlew :app:bundleRelease --no-daemon
+        run: ./gradlew :app:bundleRelease --no-daemon --stacktrace
 
       - name: Upload Unsigned Release AAB
         uses: actions/upload-artifact@v4
