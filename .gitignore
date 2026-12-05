@@ -2,8 +2,6 @@
 .gradle/
 build/
 */build/
-*/build.gradle
-*/build.gradle.kts
 
 # Local configuration
 local.properties
