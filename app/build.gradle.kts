@@ -132,7 +132,6 @@ dependencies {
     // ExoPlayer (Video playback)
     implementation("com.google.android.exoplayer:exoplayer-core:2.19.1")
     implementation("com.google.android.exoplayer:exoplayer-ui:2.19.1")
-    implementation("com.google.android.exoplayer:exoplayer-compose:2.19.1")
 
     // Vico (Charts)
     implementation("com.patrykvegy:vico-compose:2.0.0")
